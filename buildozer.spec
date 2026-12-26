@@ -6,9 +6,9 @@ source.dir = .
 source.include_exts = py,json
 version = 1.2
 
-# Uses python-for-android's stable Python 3.11 + pygame release
+# p4a master uses Python 3.11 + pygame 2.6.1 (fixes longintrepr.h)
 requirements = python3,pygame
-p4a.branch = v2024.01.21
+p4a.branch = master
 
 orientation = landscape
 fullscreen = 1
