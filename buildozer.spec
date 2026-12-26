@@ -6,13 +6,14 @@ source.dir = .
 source.include_exts = py,json
 version = 1.2
 
-# Uses python-for-android's built-in pygame + SDL2 recipe
-requirements = python3,pygame
+# Uses python-for-android's pygame-ce + SDL2 recipe
+requirements = python3,pygame-ce
+p4a.branch = develop
 
 orientation = landscape
 fullscreen = 1
 
-android.permissions =
+android.permissions = 
 android.api = 33
 android.minapi = 21
 android.archs = arm64-v8a
