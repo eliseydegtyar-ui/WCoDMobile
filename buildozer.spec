@@ -6,9 +6,8 @@ source.dir = .
 source.include_exts = py,json
 version = 1.2
 
-# Uses python-for-android's pygame-ce + SDL2 recipe
-requirements = python3,pygame-ce
-p4a.branch = develop
+# Pin Python 3.11.8 so python-for-android's pygame recipe compiles cleanly
+requirements = python3==3.11.8,pygame
 
 orientation = landscape
 fullscreen = 1
